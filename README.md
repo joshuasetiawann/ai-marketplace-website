@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="72" alt="Nexora AI" />
 
-# Nexora AI — Premium AI Marketplace
+# Nexora AI — AI Marketplace
 
-**A marketplace for discovering, buying &amp; selling curated AI models.**
+**Discover AI products, manage a store, and track marketplace orders.**
 One account to shop *and* sell · Indonesian payments · a staff-only admin area — Next.js App Router on Supabase Postgres.
 
 <p>
@@ -24,9 +23,15 @@ One account to shop *and* sell · Indonesian payments · a staff-only admin area
 
 ---
 
+## Runtime modes
+
+The sample environment defaults to `PAYMENT_PROVIDER=simulated`. Local checkout demonstrates the workflow; real payment collection needs your Midtrans or Xendit credentials and a configured webhook. Catalog, account, and seller features also need the Supabase schema and environment values below.
+
+[Setup](#-getting-started) · [Preview](#-preview) · [Deployment](#-deploy) · [Tests](#-verification)
+
 ## ✨ Overview
 
-Nexora AI is a **full-stack** marketplace web app — not static mockups. It is built from a *Precision Luxury* design language (deep-graphite glassmorphism, electric-blue accents, editorial typography) and is fully localized to **Bahasa Indonesia** with **Rupiah** pricing and local payment rails (QRIS / Virtual Account / e-wallet).
+Nexora AI combines a public product catalog, buyer library, seller studio, and staff administration area. Its interface uses **Bahasa Indonesia** and **Rupiah** pricing. Payment options depend on the configured gateway.
 
 It is modelled on how Shopee / Tokopedia actually work:
 
@@ -57,14 +62,9 @@ It is modelled on how Shopee / Tokopedia actually work:
   </tr>
 </table>
 
-### 🛡️ Admin area — `/admin`, staff only
+### Admin area
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/preview/console-admin.jpg" alt="Console — Admin" /><br/><sub><b>Admin</b> — moderation queue · reports · users</sub></td>
-    <td width="50%"><img src="docs/preview/console-developer.jpg" alt="Console — Developer" /><br/><sub><b>Developer</b> — API keys · versions · analytics</sub></td>
-  </tr>
-</table>
+The `/admin` routes cover moderation, orders, payouts, users, and messages. Access requires an admin role. Older console design captures are retained under `docs/preview/`; they are not a guarantee that every pictured control is implemented.
 
 ---
 
@@ -126,10 +126,10 @@ A buyer **browses → opens a seller's live listing → buys → pays**, and the
 
 ## ⚡ Getting started
 
-Prerequisites: **Node 20+**, and **Docker** running (the local Supabase stack runs in containers).
+Prerequisites: a Node.js release compatible with the pinned **Next.js 16** version, and **Docker** running (the local Supabase stack runs in containers).
 
 ```bash
-npm install                   # install dependencies
+npm ci                        # install locked dependencies
 npx playwright install chromium   # only needed for npm run test:e2e
 
 npx supabase start            # Postgres + Auth + Studio in Docker (first run pulls images)

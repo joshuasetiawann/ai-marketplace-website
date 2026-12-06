@@ -1,27 +1,23 @@
 <div align="center">
 
-
-# Nexora AI — AI Marketplace
+# 🛍️ Nexora AI — AI Marketplace
 
 **Discover AI products, manage a store, and track marketplace orders.**
-One account to shop *and* sell · Indonesian payments · a staff-only admin area — Next.js App Router on Supabase Postgres.
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-19-00e5ff?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-Postgres_+_RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bahasa-Indonesia-e9c349?style=flat-square" />
-</p>
-
-<br/>
-
-<img src="docs/preview/home.jpg" width="880" alt="Nexora AI — Home" />
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-00e5ff?style=flat&logo=react&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres_+_RLS-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?style=flat&logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript&logoColor=white)
+![Bahasa](https://img.shields.io/badge/Bahasa-Indonesia-e9c349?style=flat)
 
 </div>
 
 ---
+
+One account to shop *and* sell · Indonesian payments · a staff-only admin area — Next.js App Router on Supabase Postgres.
+
+<img src="docs/preview/home.jpg" width="880" alt="Nexora AI — Home" />
 
 ## Runtime modes
 
